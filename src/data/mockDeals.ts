@@ -1,0 +1,88 @@
+import { Deal } from '../types';
+
+export const mockDeals: Deal[] = [
+  {
+    id: '1',
+    title: 'Ultra-Slim Flagship Smartphone',
+    description: 'Experience the next level of mobile technology with our latest flagship smartphone featuring a stunning OLED display.',
+    imageUrl: 'https://storage.googleapis.com/dala-prod-public-storage/generated-images/a90f34b4-ff27-4a11-affb-272b8cb8aec0/smartphone-deal-244b6a6c-1776103273130.webp',
+    originalPrice: 999.99,
+    salePrice: 599.99,
+    discountPercentage: 40,
+    category: 'Electronics',
+    expiryDate: new Date(Date.now() + 1000 * 60 * 60 * 24 * 2).toISOString(), // 2 days
+    isHot: true,
+    clicks: 1240,
+    claims: 450,
+  },
+  {
+    id: '2',
+    title: 'Premium Wireless Headphones',
+    description: 'Industry-leading noise cancellation and crystal clear audio quality for the ultimate listening experience.',
+    imageUrl: 'https://storage.googleapis.com/dala-prod-public-storage/generated-images/a90f34b4-ff27-4a11-affb-272b8cb8aec0/headphones-deal-f9f54311-1776103274831.webp',
+    originalPrice: 349.99,
+    salePrice: 199.99,
+    discountPercentage: 43,
+    category: 'Electronics',
+    expiryDate: new Date(Date.now() + 1000 * 60 * 60 * 5).toISOString(), // 5 hours
+    isHot: true,
+    clicks: 890,
+    claims: 210,
+  },
+  {
+    id: '3',
+    title: 'Designer High-Performance Runners',
+    description: 'Boost your performance and style with these breathable, lightweight running shoes designed for athletes.',
+    imageUrl: 'https://storage.googleapis.com/dala-prod-public-storage/generated-images/a90f34b4-ff27-4a11-affb-272b8cb8aec0/running-shoes-deal-6903a0ca-1776103274428.webp',
+    originalPrice: 129.99,
+    salePrice: 79.99,
+    discountPercentage: 38,
+    category: 'Fashion',
+    expiryDate: new Date(Date.now() + 1000 * 60 * 60 * 12).toISOString(), // 12 hours
+    isHot: false,
+    clicks: 560,
+    claims: 120,
+  },
+  {
+    id: '4',
+    title: 'Smart Home Security System',
+    description: 'Keep your home safe with our AI-powered security camera featuring night vision and instant alerts.',
+    imageUrl: 'https://storage.googleapis.com/dala-prod-public-storage/generated-images/a90f34b4-ff27-4a11-affb-272b8cb8aec0/smart-home-deal-e994f741-1776103275190.webp',
+    originalPrice: 199.99,
+    salePrice: 89.99,
+    discountPercentage: 55,
+    category: 'Electronics',
+    expiryDate: new Date(Date.now() + 1000 * 60 * 60 * 48).toISOString(), // 48 hours
+    isHot: false,
+    clicks: 340,
+    claims: 95,
+  },
+  {
+    id: '5',
+    title: 'Professional Chef Knife Set',
+    description: 'Master your kitchen with this 7-piece professional-grade stainless steel knife set with wooden handles.',
+    imageUrl: 'https://storage.googleapis.com/dala-prod-public-storage/generated-images/a90f34b4-ff27-4a11-affb-272b8cb8aec0/kitchenware-deal-8d7fd14f-1776103274157.webp',
+    originalPrice: 249.99,
+    salePrice: 99.99,
+    discountPercentage: 60,
+    category: 'Home',
+    expiryDate: new Date(Date.now() + 1000 * 60 * 60 * 8).toISOString(), // 8 hours
+    isHot: true,
+    clicks: 720,
+    claims: 180,
+  },
+  {
+    id: '6',
+    title: 'Tropical Island Vacation Pack',
+    description: 'Book your dream vacation now! 5 days and 4 nights in a luxury overwater bungalow with all-inclusive meals.',
+    imageUrl: 'https://storage.googleapis.com/dala-prod-public-storage/generated-images/a90f34b4-ff27-4a11-affb-272b8cb8aec0/travel-deal-2ff77fb0-1776103274130.webp',
+    originalPrice: 2500.00,
+    salePrice: 1250.00,
+    discountPercentage: 50,
+    category: 'Travel',
+    expiryDate: new Date(Date.now() + 1000 * 60 * 60 * 72).toISOString(), // 72 hours
+    isHot: true,
+    clicks: 2100,
+    claims: 50,
+  },
+];
